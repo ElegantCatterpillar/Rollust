@@ -7,6 +7,12 @@ Write each entry as something the user notices, in one short sentence.
 
 ## [Unreleased]
 
+## [1.2.1] - 2026-12-09
+
+### Fixed
+
+- When the iPhone shows nothing from the last 30 days, a notice now says recent photos may be missing and that restarting the iPhone brings them back.
+
 ## [1.2.0] - 2026-12-09
 
 ### Added
