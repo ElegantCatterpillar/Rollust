@@ -7,11 +7,54 @@ Write each entry as something the user notices, in one short sentence.
 
 ## [Unreleased]
 
-## [1.0.0] - 2026-11-27
+## [1.1.0] - 2026-12-08
+
+### Added
+
+- After deleting from the iPhone, the result shows what stayed on it, folder by folder, with the date each file was taken, why it stayed and what to do: delete it yourself in Photos (and open the PC copy to see which one it is) or make another copy first.
+- Help has a new "Common problems" section: what to do when an edited photo is still listed or an edited photo or video stays on the iPhone, why Rollust counts more files than Photos, what comes back after reconnecting, and why it stops when the screen locks. The end of a delete links to it.
+- When a copy finishes, fails, waits for the iPhone or runs out of disk space, when files are deleted from the iPhone, and when an update is available, Notices says so with a Windows notification and sound, even when that iPhone's copy runs in the background.
+- Notices warns when Explore cannot read an iPhone, and when an iPhone shows far less than the space it uses and its newest photo is months old, so a backup does not silently miss the newest photos. Both warnings go away once the read works and shows everything.
+
+### Changed
+
+- Edited videos, like edited photos without an edit file, stay on the iPhone after a delete, and the delete summary says to delete them in Photos: deleting them from the PC only removes the edit.
+- Rollust always opens on Source. Prepare is no longer a step: the new Guide button, between Notices and Help, opens it as a window, and it opens by itself the first time.
+- Each iPhone keeps its own tab, step and progress. Back and the step dots stay on that iPhone, and a step with nothing to show yet is locked instead of opening empty.
+- While an iPhone copies or deletes, its Explore and Destination screens are view-only. After a copy you can prepare a new one; the last result stays open until the new copy starts.
+- The guide no longer blocks when the Apple driver is missing: it says so and lets you go on.
+- Settings → Appearance, Data and privacy, License and Uninstall fit without scrolling. In Appearance the custom accent color opens in a small window under its swatch and the preview is one line; Data and License show their items in two columns.
+- Backing up again is much faster: copies that Rollust already checked and that have not changed on the PC are not read again. Deleting from the iPhone still checks every file again first.
+- Reading the list of files on the iPhone again is faster: Rollust asks for them in groups instead of one at a time. The first read after plugging it in takes as long as before.
+- When the iPhone is unplugged or locked, its tab says "Disconnected" and Explore and Destination wait for it instead of failing when the copy starts. They unlock by themselves when it is back, and your selection is kept.
+- The Result screen has two buttons instead of "New backup": "Back up another iPhone" goes to Source, and "Back up this iPhone again" goes to its files and waits while that iPhone is not connected.
+- The log no longer fills up while the Source screen waits: the device list is written only when it changes, and it is checked less often once the iPhone is ready.
+- On Source, an iPhone's state ("Ready", "Locked", copying) is shown as a chip, and "Backup history" sits below it at the same width.
+
+### Fixed
+
+- Files you delete from the iPhone no longer show up again in Explore until you unplug it. The iPhone keeps listing them until then; if one was not really deleted, it shows again after reconnecting.
+- When the iPhone stops answering during a delete, the delete stops right away instead of failing file by file. A window tells you where it stopped, how many files are left on the iPhone, and how to get it back (unlock it, plug it in again or restart it), and Delete again checks what is left.
+- That window also shows when the iPhone stops letting Rollust read its files, or says a file was deleted while it is still there. Before, the delete went on to the next files and then stopped with a plain error.
+- Source tells an iPhone that stopped answering ("Not answering", with a red notice to plug it in again or restart it) apart from one that is only locked. Before, both said "Locked".
+- Source no longer scrolls at 1024x700 while it waits for an iPhone and shows the cable tip.
+- Deleting an edited photo now actually removes it. Before, Rollust reported its files deleted, but the iPhone brought them back. Now the photo goes through its edit file (IMG_O####.AAE), so the original, the edited copy and the edits leave together. The iPhone list drops the photo only after you reconnect it, and the end of the delete says so. An edited photo without that file can't be deleted from the PC: it stays whole, and Rollust tells you to delete it in Photos. If any file of a photo can't be deleted, the whole photo stays.
+- With Windows "Text size" above 100%, the window grows by the same amount, so screens keep their layout instead of scrolling. It never grows past the screen and never shrinks a window you enlarged.
+- A date range you chose in Explore is kept when the iPhone shows more folders after reconnecting: folders outside the range are no longer picked.
+- ProRAW photos (.DNG) and TIFF files are recognized and checked instead of showing "Unrecognized format"; a cut-off copy fails verification.
+- WebP and JPEG XL images and camera RAW photos (CR2, NEF, ARW, PEF, SRW, ORF, RW2, RAF) are recognized and checked too, instead of showing "Unrecognized format".
+- During an automatic update the installer window shows its full installing page. It used to paint only one corner and leave the rest gray.
+
+## [1.0.0] - 2026-12-01
 
 ### Changed
 
 - Rollust is now freeware under the Rollust Freeware License: still free for personal and commercial use, but its source code is no longer published. Settings → License lists the bundled third-party licenses.
+- Deleting from the iPhone is its own step in the wizard, after Copy. It is always shown, grayed out when the job does not delete.
+- Before deleting, Rollust always reads again from the iPhone the files that were already on the PC and compares their SHA-256 with the copy. A file that does not match stays on the iPhone.
+- The Windows title bar follows the app theme: light or dark everywhere, and on Windows 11 the same colors as the app.
+- The window can't be made smaller than the size it opens at (1100×720), unless the screen is smaller.
+- Every screen and the Settings, Help and report dialogs use the extra room when the window is maximized.
 
 ### Added
 
@@ -19,6 +62,25 @@ Write each entry as something the user notices, in one short sentence.
 - Explore shows how many backed-up files were deleted from the iPhone since, and "View history" lists them with whether the PC copy is still there, plus each iPhone's recent activity. Clean only forgets them in Rollust; it never touches the iPhone or the PC.
 - Rollust remembers each iPhone and what was backed up from it and where, in a file encrypted with Windows so only Rollust on your account can read it. Explore marks files backed up and still on the PC in green, and files backed up but no longer at that path in yellow ("No longer there"), with the date and folder; it never searches other folders. Settings → Data can forget it.
 - Uninstalling now honors the two boxes in Settings → Uninstall: it deletes your settings, or the scan cache, the iPhone history and the logs, only if you checked them. Your copied photos and their reports are never touched.
+- While it deletes, the Delete screen shows two bars (re-verified and deleted), the file in hand, how many were deleted, stay or failed, and a live log. When it ends it says how much space was freed and lists the files that stayed on the iPhone with the reason.
+- A photo's edit file (.AAE) rides on its photo's row in Explore and follows it: it is copied with it and stays on the iPhone while its photo stays.
+- Source lists the iPhones Rollust already knows and counts in the background what is new on each.
+- Each iPhone's tab in the title bar closes from its X.
+- The device history marks cancelled copies.
+- Explore shows a progress bar and a percentage while it checks the iPhone for changes. Each folder weighs its file count.
+- A custom installer with Rollust's own pages. The installer and the uninstaller speak Spanish when Windows is in Spanish.
+
+### Fixed
+
+- Explore reads the iPhone again after a delete, so it lists only what is left.
+- An iPhone set up again after its copy shows one tab instead of two.
+- Opening another iPhone's copy from the title bar no longer hides the tab of the iPhone you were setting up, and its Explore refresh keeps running.
+- After "New backup", the last copy's Copy / Delete and Result screens stay open until the new copy starts, so you can still go back and delete from the iPhone what was verified. They no longer open empty.
+- Coming back to Explore (e.g. from Destination) shows the green "already on the PC" marks right away instead of turning everything blue until the check of the iPhone ends.
+- The Copy and Result steps stay locked for an iPhone being set up that has no copy yet.
+- After a cancel, Rollust stops verifying the files that were already in the destination.
+- Prepare finds the iPhone on its summary without pressing Check again.
+- The Copy, Delete and Result screens no longer scroll as a whole page; the lists inside them scroll instead.
 
 ## [0.2.0] - 2026-11-24
 
