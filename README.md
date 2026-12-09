@@ -51,6 +51,8 @@ Rollust is not made, endorsed or supported by Apple. iPhone, iCloud and Apple ar
 
 **Rollust — copia la galería de tu iPhone a tu PC, sin iCloud**
 
+[Descargar](https://github.com/ElegantCatterpillar/Rollust/releases/latest) · [Registro de cambios](CHANGELOG.es.md)
+
 **Tu galería a salvo. Tu iPhone, libre.**
 
 Rollust copia las fotos y videos de un iPhone conectado por USB a una carpeta de tu PC con Windows. Revisa cada archivo copiado y te dice qué carpetas del iPhone ya puedes borrar, para liberar espacio en el iPhone sin pagar iCloud y sin perder un recuerdo. Nada sale de tu PC.

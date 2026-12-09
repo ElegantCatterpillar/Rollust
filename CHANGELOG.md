@@ -3,9 +3,15 @@
 All notable changes to Rollust are listed here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [Semantic Versioning](https://semver.org/).
 
-Write each entry as something the user notices, in one short sentence.
+Write each entry as something the user notices, in one short sentence. Add the same entry, in Spanish, to `CHANGELOG.es.md`: the app shows the notes in its own language.
 
 ## [Unreleased]
+
+## [1.2.3] - 2026-12-09
+
+### Fixed
+
+- The notes of an update and the "See all changes" link show in the app's language.
 
 ## [1.2.2] - 2026-12-09
 
