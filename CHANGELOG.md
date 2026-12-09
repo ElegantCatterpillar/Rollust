@@ -7,6 +7,18 @@ Write each entry as something the user notices, in one short sentence.
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-09
+
+### Added
+
+- Delete from the iPhone lets you choose a date range with the same bar as Explore (All, Older than a year, Last 12 months, This year, or your own months or days). Only the files taken in that range are deleted; the rest stay on the iPhone.
+- When edited photos or videos stay on the iPhone, the delete step says so in a notice you can't miss, with how many there are and that you delete them yourself in the Photos app. "Why?" opens the explanation in Help.
+
+### Changed
+
+- In Backup history, the files that left the iPhone show as a summary (how many are on the PC and how many are not), and the list opens when you ask for it. The title and that summary stay put; only the activity scrolls.
+- Under the date range, the delete step lists only the reasons files stay that apply, instead of every reason with a zero.
+
 ## [1.1.0] - 2026-12-08
 
 ### Added
