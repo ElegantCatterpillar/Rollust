@@ -7,6 +7,12 @@ Write each entry as something the user notices, in one short sentence.
 
 ## [Unreleased]
 
+## [1.2.2] - 2026-12-09
+
+### Fixed
+
+- Opening Rollust always checks for a new version, even if it already checked earlier that day.
+
 ## [1.2.1] - 2026-12-09
 
 ### Fixed
