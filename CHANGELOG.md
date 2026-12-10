@@ -7,6 +7,13 @@ Write each entry as something the user notices, in one short sentence. Add the s
 
 ## [Unreleased]
 
+## [1.2.4] - 2026-12-10
+
+### Fixed
+
+- The installer and the uninstaller show the Rollust icon instead of the generic one.
+- "View update" in the new-version notice opens Settings → Updates, where the update downloads, instead of only saying where to go.
+
 ## [1.2.3] - 2026-12-09
 
 ### Fixed

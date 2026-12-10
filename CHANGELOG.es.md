@@ -7,6 +7,13 @@ Escribe cada entrada como algo que el usuario nota, en una oración corta. Cada 
 
 ## [Sin publicar]
 
+## [1.2.4] - 2026-12-10
+
+### Corregido
+
+- El instalador y el desinstalador muestran el icono de Rollust en lugar del genérico.
+- "Ver actualización", en el aviso de versión nueva, abre Ajustes → Actualizaciones, donde se descarga, en lugar de solo decir adónde ir.
+
 ## [1.2.3] - 2026-12-09
 
 ### Corregido
