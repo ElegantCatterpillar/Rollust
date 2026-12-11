@@ -9,6 +9,7 @@ Rollust copies the photos and videos from an iPhone connected by USB to a folder
 ## What it does
 
 - **Copies by USB.** Photos and videos go straight from the iPhone to the folder you pick. Pick the whole gallery, a date range or exact folders and files.
+- **Starts fast.** It lists the iPhone's folders first and reads only the ones you pick, instead of the whole iPhone.
 - **Checks every file.** Each copied file is checked for size, hash and decoding while the copy goes on.
 - **Says what is safe to delete.** The result lists each iPhone folder and marks it "Safe to delete" only when every file in it was copied and checked.
 - **Several iPhones at once.** Plug in two iPhones and back them up at the same time, each one into its own folder.
@@ -60,6 +61,7 @@ Rollust copia las fotos y videos de un iPhone conectado por USB a una carpeta de
 ### Qué hace
 
 - **Copia por USB.** Las fotos y videos van directo del iPhone a la carpeta que elijas: toda la galería, un rango de fechas o carpetas y archivos exactos.
+- **Empieza rápido.** Primero lista las carpetas del iPhone y solo lee las que eliges, en lugar de leer todo el iPhone.
 - **Revisa cada archivo.** Comprueba el tamaño, el hash y que cada archivo se pueda abrir, mientras la copia sigue.
 - **Dice qué es seguro borrar.** El resultado lista cada carpeta del iPhone y solo la marca «Lista para borrar» cuando todos sus archivos se copiaron y verificaron.
 - **Varios iPhones a la vez.** Conecta dos iPhones y respáldalos al mismo tiempo, cada uno en su propia carpeta.

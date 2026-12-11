@@ -7,6 +7,18 @@ Escribe cada entrada como algo que el usuario nota, en una oración corta. Cada 
 
 ## [Sin publicar]
 
+## [1.3.0] - 2026-12-10
+
+### Cambiado
+
+- Explorar lista primero las carpetas del iPhone y solo lee las que eliges, así abre en segundos en lugar de leer todo el iPhone.
+- Una carpeta sin leer muestra cuántos archivos tiene y un tamaño estimado («~»); el real aparece al leerla.
+- Origen estima lo nuevo con las carpetas desde tu última copia: «~1,240 archivos · ~114 GB en carpetas desde tu última copia».
+
+### Corregido
+
+- Volver a Explorar durante una copia o un borrado ya no la cancela por leer el iPhone al mismo tiempo.
+
 ## [1.2.4] - 2026-12-10
 
 ### Corregido

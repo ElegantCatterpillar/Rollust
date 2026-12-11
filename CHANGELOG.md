@@ -7,6 +7,18 @@ Write each entry as something the user notices, in one short sentence. Add the s
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-10
+
+### Changed
+
+- Explore lists the iPhone's folders first and reads only the folders you pick, so it opens in seconds instead of reading the whole iPhone.
+- An unread folder shows its file count and an estimated size ("~"); the real size shows once it is read.
+- Source estimates what is new from the folders since your last copy: "~1,240 files · ~114 GB in folders since your last copy".
+
+### Fixed
+
+- Coming back to Explore during a copy or a delete no longer cancels it by reading the iPhone at the same time.
+
 ## [1.2.4] - 2026-12-10
 
 ### Fixed
