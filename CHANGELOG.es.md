@@ -7,6 +7,12 @@ Escribe cada entrada como algo que el usuario nota, en una oración corta. Cada 
 
 ## [Sin publicar]
 
+## [1.3.2] - 2026-12-12
+
+### Cambiado
+
+- Si actualizas desde una versión anterior, la tarjeta de actualización en Ajustes muestra los cambios de todas las versiones que te faltan, de la más nueva a la más antigua, en lugar de solo la última.
+
 ## [1.3.1] - 2026-12-11
 
 ### Cambiado

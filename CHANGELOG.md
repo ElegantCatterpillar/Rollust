@@ -7,6 +7,12 @@ Write each entry as something the user notices, in one short sentence. Add the s
 
 ## [Unreleased]
 
+## [1.3.2] - 2026-12-12
+
+### Changed
+
+- When you update from an older version, the update card in Settings lists the changes of every version you missed, newest first, instead of only the latest one.
+
 ## [1.3.1] - 2026-12-11
 
 ### Changed
