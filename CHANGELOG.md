@@ -7,6 +7,12 @@ Write each entry as something the user notices, in one short sentence. Add the s
 
 ## [Unreleased]
 
+## [1.3.1] - 2026-12-11
+
+### Changed
+
+- Explore now starts with your oldest month selected, and reads and copies from the oldest photos to the newest, so the ones you would miss most are saved first.
+
 ## [1.3.0] - 2026-12-10
 
 ### Changed

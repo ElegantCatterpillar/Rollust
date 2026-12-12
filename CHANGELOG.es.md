@@ -7,6 +7,12 @@ Escribe cada entrada como algo que el usuario nota, en una oración corta. Cada 
 
 ## [Sin publicar]
 
+## [1.3.1] - 2026-12-11
+
+### Cambiado
+
+- Explorar ahora empieza con tu mes más antiguo seleccionado, y lee y copia de las fotos más antiguas a las más nuevas, para respaldar primero las que más extrañarías.
+
 ## [1.3.0] - 2026-12-10
 
 ### Cambiado
