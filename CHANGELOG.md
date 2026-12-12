@@ -7,6 +7,17 @@ Write each entry as something the user notices, in one short sentence. Add the s
 
 ## [Unreleased]
 
+## [1.3.3] - 2026-12-12
+
+### Changed
+
+- Rollust uses much less of your PC while it waits or sits in the background, and its animations pause when you are not looking at the window.
+- Copies that skip many photos already on your PC, and starting a copy, no longer make the window stutter.
+
+### Fixed
+
+- If Rollust closes in the middle of a copy, it remembers the photos it already copied instead of forgetting them.
+
 ## [1.3.2] - 2026-12-12
 
 ### Changed

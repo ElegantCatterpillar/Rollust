@@ -7,6 +7,17 @@ Escribe cada entrada como algo que el usuario nota, en una oración corta. Cada 
 
 ## [Sin publicar]
 
+## [1.3.3] - 2026-12-12
+
+### Cambiado
+
+- Rollust usa mucho menos tu PC mientras espera o está en segundo plano, y sus animaciones se pausan cuando no estás viendo la ventana.
+- Las copias que saltan muchas fotos que ya están en tu PC, y el inicio de una copia, ya no hacen que la ventana se trabe.
+
+### Corregido
+
+- Si Rollust se cierra a mitad de una copia, recuerda las fotos que ya copió en lugar de olvidarlas.
+
 ## [1.3.2] - 2026-12-12
 
 ### Cambiado
