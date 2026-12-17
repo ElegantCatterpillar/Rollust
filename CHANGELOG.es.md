@@ -7,6 +7,12 @@ Escribe cada entrada como algo que el usuario nota, en una oración corta. Cada 
 
 ## [Sin publicar]
 
+## [1.3.4] - 2026-12-17
+
+### Corregido
+
+- Una carpeta que marcas fuera del rango de fechas sigue marcada cuando Rollust termina de leerla.
+
 ## [1.3.3] - 2026-12-12
 
 ### Cambiado

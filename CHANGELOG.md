@@ -7,6 +7,12 @@ Write each entry as something the user notices, in one short sentence. Add the s
 
 ## [Unreleased]
 
+## [1.3.4] - 2026-12-17
+
+### Fixed
+
+- A folder you tick outside the date range stays ticked once Rollust finishes reading it.
+
 ## [1.3.3] - 2026-12-12
 
 ### Changed
